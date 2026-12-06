@@ -10,6 +10,9 @@ day. The sandbox has no network, so the call is baked in as a constant.
 v2 vs v1 (01a24732, R1 1596/1605): v1 hedged with a RANGE
 $1,380-$1,440. Criterion 3 of the judge brief demands a single clear
 view argued at full strength, no hedging. v2 gives ONE number, $1,410.
+
+The program is fully deterministic: same text on every run, no clock,
+no randomness, no network.
 """
 
 import os

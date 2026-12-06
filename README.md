@@ -5,7 +5,9 @@
 [![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/yappp4/eth-tomorrow-v2-yapp/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
 
 One short ETH forecast for tomorrow, written by `main.py` to
-`/output/entry.txt` (gate: UTF-8, 1–600 characters).
+`/output/entry.txt` (gate: UTF-8, 1–600 characters). The entry text is
+436 characters and identical on every run — no clock, no randomness,
+no network.
 
 ## The call
 
